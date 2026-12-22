@@ -42,4 +42,4 @@ Everything the desktop player can do. For the first steps, see [[Home]].
 
 ## Updates
 
-- The player asks GitHub every hour whether there is a new version, and shows an "Update" button next to the search when there is. It is in the menu too. Nothing is installed until you press it. In "Settings" that can be turned off, and there is a button to check at once.
+- The player asks GitHub every hour whether there is a new version, and shows an "Update" button next to the search when there is. It is in the menu too. Nothing is installed until you press it. "Settings" has a switch for the hourly check and a button to check at once.

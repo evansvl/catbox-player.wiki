@@ -37,7 +37,7 @@ Everything the desktop player can do. For the first steps, see [[Home]].
 ## Sharing
 
 - Right-click a playlist to share it: it gets a public page on catbox.moe, and one link is enough for friends to listen. Update the page after changes, or stop sharing, in the same place.
-- The current track can be shown in Discord. This is off until you turn it on in "Settings".
+- The current track can be shown in Discord. This is off until you turn it on in "Settings". The cover is then put on litterbox.catbox.moe for 3 days, without your userhash, as Discord only shows pictures from the internet. If you like, a button in your status leads others to the download page.
 - A right click on a track opens its menu. "Copy link" copies the address of the file on catbox, to send to friends: anyone who has it can listen, without the player.
 
 ## Updates

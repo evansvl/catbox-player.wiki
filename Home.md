@@ -1,1 +1,24 @@
-Welcome to the catbox-player wiki!
+A player for your music on [catbox.moe](https://catbox.moe).
+
+## First steps
+
+1. **Download** the player from the [releases](https://github.com/evansvl/catbox-player/releases/latest) page. On Windows, take `catbox-player-setup.exe`; there is an archive for Linux.
+2. **Make an account** on [catbox.moe](https://catbox.moe), if you have none, and copy the `userhash` from its Manage Account page.
+3. **Paste it** into the player and drop your music on the window. That's it.
+
+For another computer, choose "Connect a device" in the menu and enter the code there.
+
+> [!NOTE]
+> The installer is not signed, so Windows may warn that it does not know it. Choose "More info", then "Run anyway".
+
+> [!IMPORTANT]
+> Your `userhash` and the code for another device are as good as a password. Don't show them to anyone.
+
+## Pages
+
+- [[Guide]]: everything the player can do
+- [[Keys]]
+- [[Looks]]: change how the player looks
+- [[Command line tool]]
+- [[How sync works]]
+- [[Building and contributing]]

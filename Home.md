@@ -2,7 +2,7 @@ A player for your music on [catbox.moe](https://catbox.moe).
 
 ## First steps
 
-1. **Download** the player from the [releases](https://github.com/evansvl/catbox-player/releases/latest) page. On Windows, take `catbox-player-setup.exe`; there is an archive for Linux.
+1. **Download** the player from the [releases](https://github.com/evansvl/catbox-player/releases/latest) page. On Windows, take `catbox-player-setup.exe`; for Linux there are [packages](https://github.com/evansvl/catbox-player#linux).
 2. **Make an account** on [catbox.moe](https://catbox.moe), if you have none, and copy the `userhash` from its Manage Account page.
 3. **Paste it** into the player and drop your music on the window. That's it.
 

@@ -1,6 +1,6 @@
 You need no other program for this: open **Customize** (Ctrl+,), click the look closest to what you want, and change its text. The player follows as you type. If a line has a mistake, it is named below the text and skipped, so nothing can break.
 
-Your own changes are kept. When you choose another look, the one you had is saved as **My look** in the list.
+Your own changes are kept. When you choose another look, the one you had is saved as **My look** in the list. To remove a look, point at it and click the cross. Your own go to the folder `looks/removed`, and those that come with the player are hidden until you click **Show hidden**.
 
 - [The first change](#the-first-change)
 - [Colors](#colors)

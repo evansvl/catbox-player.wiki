@@ -18,6 +18,7 @@ Everything the desktop player can do. For the first steps, see [[Home]].
 - The search looks at titles, artists, albums and genres. Name one of them to look only there: `genre:rock`, `artist:"the band"`, `album:live`, `title:night`.
 - Drag the tabs at the top to change their order, and right-click one to hide it. The "+" beside them makes a playlist and brings hidden tabs back.
 - The list follows the track that plays, unless you have scrolled it in the last ten seconds. Click the small cover at the bottom left to go to that track at any time.
+- Click the artist or the album under the title at the bottom left, or at the top of the menu of a track, to open everything by that artist or that album. If a track has several artists, you can choose one.
 - Choose several tracks with Ctrl, Shift or Ctrl+A to queue, like, sort into playlists or remove them at once. Drag them to change the order of the queue or a playlist, and press Delete to take them out.
 - Drop files or folders on the window to upload them. A bar at the bottom shows how far they are.
 - [[Bring in music from YouTube, SoundCloud and other sites|Importing music]] with a link or a search.

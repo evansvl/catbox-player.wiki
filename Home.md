@@ -17,8 +17,9 @@ For another computer, choose "Connect a device" in the menu and enter the code t
 ## Pages
 
 - [[Guide]]: everything the player can do
+- [[Importing music]]: from YouTube, SoundCloud and other sites
 - [[Keys]]
-- [[Looks]]: change how the player looks
+- [[Looks]]: change how the player looks, [[make a look of your own|Making a look]]
 - [[Command line tool]]
 - [[How sync works]]
 - [[Building and contributing]]

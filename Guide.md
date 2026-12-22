@@ -8,7 +8,7 @@ Everything the desktop player can do. For the first steps, see [[Home]].
 - Formats: MP3, FLAC, Ogg Vorbis, Opus, AAC/M4A, WAV, AIFF.
 - The queue and the position in the track are still there after a restart.
 - Closing the window leaves the player near the clock, and the music goes on. Quit from the menu there, or turn off "Keep playing when closed" in "Settings". There you can also have the player start with the computer.
-- The mini player stays above other windows: drag it anywhere, and it shows the line being sung.
+- The mini player stays above other windows: drag it anywhere, and it shows the line being sung. How it looks and where the lyrics go is [[up to you|Making a look]].
 - The full screen shows a big cover and the lyrics. The sleep timer in the menu fades the music out after a while, or stops it after the current track.
 
 ## The library
@@ -17,7 +17,8 @@ Everything the desktop player can do. For the first steps, see [[Home]].
 - "Albums" and "Artists" show covers in a grid. "For you" has lists that make themselves: recently added, not played lately, and most played.
 - Drag the tabs at the top to change their order, and right-click one to hide it. The "+" beside them makes a playlist and brings hidden tabs back.
 - Choose several tracks with Ctrl, Shift or Ctrl+A to queue, like, sort into playlists or remove them at once. Drag them to change the order of the queue or a playlist, and press Delete to take them out.
-- Drop files or folders on the window to upload them.
+- Drop files or folders on the window to upload them. A bar at the bottom shows how far they are.
+- [[Bring in music from YouTube, SoundCloud and other sites|Importing music]] with a link or a search.
 - "Statistics" shows how long you listened, and to what most, this month, this year and ever. All your devices count together. A track counts as played after half of it, or four minutes.
 
 ## Lyrics

@@ -1,36 +1,28 @@
-The whole look is a text file, in the manner of Hyprland's config. Open the editor with Ctrl+, or from the menu. It has a window of its own, beside the player: changes show as you type, and a line with a mistake is reported and skipped.
+A look decides how the whole player looks: colors, wallpaper, corners, fonts, where things stand, how the mini player shows lyrics, and even keys.
 
-```ini
-$pink = #ff4fa3
+## Choosing one
 
-colors {
-    accent = $pink
-    border = #38e1ff $pink 45deg
-    panel = rgba(100f1ccc)
-}
+1. Open **Customize** from the menu, or press Ctrl+,
+2. Click a look. The player changes at once.
+3. Above the text, choose what the windows are made of: plain, acrylic or mica (these two need Windows 11), and how much shows through.
 
-wallpaper {
-    image = cover
-}
-
-shape {
-    gap = 12
-    rounding = 12
-    border-width = 2
-}
-
-bind = CTRL SHIFT, S, shuffle
-```
-
-- Colors, gradients, transparency, blur, wallpaper, fonts, gaps, corners, borders, the places of the player and lyrics, animations and keys can be changed. The [usual look](https://github.com/evansvl/catbox-player/blob/main/crates/desktop/looks/Gold.conf) lists every setting.
-- `accent = cover` and `image = cover` take the color and the background from the cover of the current track.
-- To share a look, copy its text or save it to a file. A look cannot run programs or open addresses.
-- The look in use is `look.conf` in the data folder (`%APPDATA%\catbox-player` on Windows, `~/.local/share/catbox-player` on Linux), and can be edited there as well. Your own looks and wallpapers go to the `looks` folder next to it.
-- Windows can be see-through, or made of acrylic or mica, whatever the look: choose it above the text of the look. Acrylic and mica need Windows 11.
-
+There are 14 to start from: Gold, Liquid Glass, Glass, Aurora, Catppuccin, Tokyo Night, Rosé Pine, Dracula, Nord, Gruvbox, Forest, Mono, Latte and Paper.
 
 | Liquid Glass | Rosé Pine |
 |:---:|:---:|
 | ![Liquid Glass](https://raw.githubusercontent.com/evansvl/catbox-player/main/docs/images/look-liquid-glass.jpg) | ![Rosé Pine](https://raw.githubusercontent.com/evansvl/catbox-player/main/docs/images/look-rose-pine.jpg) |
 
-Made a nice one? [Share it](https://github.com/evansvl/catbox-player/issues/new?template=look.yml).
+## Making your own
+
+Every look is a short text, and you can change it right there in **Customize**.
+
+- [[Making a look]]: from the first color to a finished look, step by step, with ready pieces to copy
+- [[Look settings]]: every setting, what it does and what it takes
+
+## Sharing
+
+- **Copy all** puts the text of your look on the clipboard, **Save as…** makes a file of it. **Open file…** adds a look somebody sent you.
+- It is safe to try looks of other people: a look cannot run programs, open addresses or reach files outside its folder.
+- A wallpaper is a separate picture, so send it along with the look.
+
+Made a nice one? [Show it](https://github.com/evansvl/catbox-player/issues/new?template=look.yml).

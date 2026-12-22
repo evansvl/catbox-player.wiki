@@ -15,4 +15,4 @@
 | F11 | Full screen |
 | Ctrl+Q | Quit |
 
-Media keys work too. Keys can be changed in the text of a [[look|Looks]].
+Media keys work too. Keys can be changed in the text of a look: see [[Look settings]].

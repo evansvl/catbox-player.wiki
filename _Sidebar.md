@@ -2,8 +2,11 @@
 
 - [[Home]]
 - [[Guide]]
+- [[Importing music]]
 - [[Keys]]
 - [[Looks]]
+- [[Making a look]]
+- [[Look settings]]
 
 **For the curious**
 

@@ -17,6 +17,7 @@ Everything the desktop player can do. For the first steps, see [[Home]].
 - "Albums", "Artists" and "Genres" show covers in a grid. A track by several artists is with each of them, guests too. If a name was split that should not be, put a semicolon after it in "Edit details": `This & That;`. "For you" has lists that make themselves: recently added, not played lately, and most played.
 - The search looks at titles, artists, albums and genres. Name one of them to look only there: `genre:rock`, `artist:"the band"`, `album:live`, `title:night`.
 - Drag the tabs at the top to change their order, and right-click one to hide it. The "+" beside them makes a playlist and brings hidden tabs back.
+- The list follows the track that plays, unless you have scrolled it in the last ten seconds. Click the small cover at the bottom left to go to that track at any time.
 - Choose several tracks with Ctrl, Shift or Ctrl+A to queue, like, sort into playlists or remove them at once. Drag them to change the order of the queue or a playlist, and press Delete to take them out.
 - Drop files or folders on the window to upload them. A bar at the bottom shows how far they are.
 - [[Bring in music from YouTube, SoundCloud and other sites|Importing music]] with a link or a search.
@@ -41,4 +42,4 @@ Everything the desktop player can do. For the first steps, see [[Home]].
 
 ## Updates
 
-- The player asks GitHub once a day whether there is a new version, and installs it when you say so in the menu. That can be turned off in "Settings".
+- The player asks GitHub every hour whether there is a new version, and installs it when you say so in the menu. In "Settings" that can be turned off, and there is a button to check at once.

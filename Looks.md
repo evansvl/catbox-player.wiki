@@ -31,6 +31,6 @@ bind = CTRL SHIFT, S, shuffle
 
 | Liquid Glass | Rosé Pine |
 |:---:|:---:|
-| ![Liquid Glass](https://raw.githubusercontent.com/evansvl/catbox-player/main/docs/images/look-liquid-glass.png) | ![Rosé Pine](https://raw.githubusercontent.com/evansvl/catbox-player/main/docs/images/look-rose-pine.png) |
+| ![Liquid Glass](https://raw.githubusercontent.com/evansvl/catbox-player/main/docs/images/look-liquid-glass.jpg) | ![Rosé Pine](https://raw.githubusercontent.com/evansvl/catbox-player/main/docs/images/look-rose-pine.jpg) |
 
 Made a nice one? [Share it](https://github.com/evansvl/catbox-player/issues/new?template=look.yml).

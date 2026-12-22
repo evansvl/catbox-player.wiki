@@ -1,6 +1,6 @@
 Everything the desktop player can do. For the first steps, see [[Home]].
 
-![The track list with lyrics beside it](https://raw.githubusercontent.com/evansvl/catbox-player/main/docs/images/main.png)
+![Albums as a grid of covers](https://raw.githubusercontent.com/evansvl/catbox-player/main/docs/images/main.jpg)
 
 ## Playing
 

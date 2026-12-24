@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Guide]]
+- [[Android]]
 - [[Importing music]]
 - [[Keys]]
 - [[Looks]]
